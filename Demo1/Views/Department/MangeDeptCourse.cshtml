@@ -1,0 +1,33 @@
+﻿@model Department
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>MangeDeptCourse</title>
+</head>
+<body>
+    <h1>Update Department @Model.DeptName Courses</h1>
+    <form method="post">
+        <label>Course to remove</label>
+        <select name="coursestoremove" multiple>
+            @foreach (var item in Model.Courses)
+            {
+                <option value="@item.CrsId">@item.Name</option>
+            }
+        </select><br />
+        <label>Course to add</label>
+        <select name="coursestoadd" multiple> 
+            @foreach (var item in ViewBag.CoursesNotInDept)
+            {
+                <option value="@item.CrsId">@item.Name</option>
+            }
+        </select><br />
+        <input type="submit" value="Add"/>
+    </form>
+</body>
+</html>

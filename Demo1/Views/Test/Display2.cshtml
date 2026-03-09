@@ -1,0 +1,40 @@
+﻿@*@using ITIEntities;@*make it here or you can use it when you add it to the ViewImports.cshtml *@
+@* the @ symbol considered as a conerting block as it says that the following code is CS not HTML *@
+@* @model Student *@
+@model Display2ViewModel
+@{
+    Layout = null;
+    int x = 10;
+    List<string> names = ["aly","mahmoud","sara"];
+    @*Student s1 = new Student() {Id =10,Name = "akmal",Age = 20 };@*you can put this object in tour controller and just share it with your view*@
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Display2</title>
+</head>
+<body>
+    <h1>x</h1>
+    <h1>@x </h1>
+    <h1>@x + 65</h1>
+    <h1>@(x+65)</h1>
+    <ul>
+        @foreach (var name in names){ 
+            <li>@name</li>
+        }
+    </ul>
+    @* <h1>@s1</h1>@*this result as the name space to show the student data you need to override the to string method in your class Student*@
+    @*if you donot want to make the override of the to string make the following*@
+    @* <h1>@s1.Age @s1.Name,@s1.Id</h1> *@
+    <h1>@((int)ViewData["x"] + 1)</h1> @*we needed casting here as the view data returns object not integers*@
+    <h1>@ViewData["student"]</h1>
+    <h1>z=@ViewBag.z</h1> @*here view bag doesnot need the [] and it can also convert without explicit converting*@
+    <h1>z=@(ViewBag.z +1)</h1>
+    <h1>@ViewData["z"]</h1>@*as this runs so this is a proof that the view bag is just a wrapper of the view data*@
+    <h1>@Model.Student.Name@Model.X</h1>@*this displays the param object that was send from the controller*@
+    <h1>Hello MVC World</h1>
+</body>
+</html>

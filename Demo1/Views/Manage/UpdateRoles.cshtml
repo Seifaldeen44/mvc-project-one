@@ -1,0 +1,27 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model IdentityUser
+@{
+    ViewData["Title"] = "UpdateRoles";
+}
+
+<h1>UpdateRoles of User @Model.UserName</h1>
+<form method="post">
+    Roles Already Assigned
+    <select multiple name="RolesToRemove">
+        @foreach (var item in ViewBag.userRoles)
+        {
+            <option>@item</option>
+        }
+    </select>
+    <br />
+    Roles Not Assigned
+    <select multiple name="RolesToAdd">
+        @foreach (var item in ViewBag.rolesNotAssignedToUser)
+        {
+            <option>@item</option>
+        }
+    </select>
+    <br />
+    <input type="submit" value="update"/>
+</form>
+

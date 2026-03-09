@@ -1,0 +1,24 @@
+﻿@model Department
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Create</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+</head>
+<body>
+    @* <form asp-action="Add" asp-controller="department" method="post"> *@
+        @* <form action="/department/Create" method="post"> *@
+    <form asp-action="Create" asp-controller="department" method="post">
+        <label>Dept_Id</label><input asp-for="DeptId"/><br />
+        <label>Dept_Name</label><input asp-for="DeptName" /><br />
+        <label>Capacity</label><input asp-for="Capacity" /><br />
+        <input type="submit" value="Create" class="btn btn-primary"/>
+    </form>
+</body>
+</html>

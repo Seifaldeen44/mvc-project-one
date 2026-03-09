@@ -1,0 +1,14 @@
+﻿@using Microsoft.AspNetCore.Identity
+@model IEnumerable<IdentityUser>
+@{
+    ViewData["Title"] = "GetAllUsers";
+}
+
+<h1>GetAllUsers</h1>
+<ul>
+    @foreach (var user in Model)
+    {
+        <li><a asp-action="updateroles" asp-route-id="@user.Id">@user.UserName</a></li>
+    }
+    <li></li>
+</ul>

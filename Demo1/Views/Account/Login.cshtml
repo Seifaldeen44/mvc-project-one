@@ -1,0 +1,21 @@
+﻿@model LoginVM
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Login</title>
+</head>
+<body>
+    <form method="post" >
+        <div asp-validation-summary="ModelOnly"></div>
+        <input asp-for="UserName"/><br />
+        <input asp-for="Password" /><br />
+        <input type="submit" value="Login" />
+    </form>
+</body>
+</html>

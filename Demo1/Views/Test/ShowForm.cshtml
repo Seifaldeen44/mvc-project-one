@@ -1,0 +1,27 @@
+﻿
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>ShowForm</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet"/>
+</head>
+<body>
+    @* <form action="/test/add" method="post">@*post so that the values of x and y donot shown in the url string*@
+        @* <label>x</label><input type="text" name="x"/><br/>
+        <label>y</label><input type="text" name="y" />
+        <input type="submit" value="add"/> *@
+    @* </form> *@ 
+    <form method="post">@*to make it subtract and add //remove the action from the form tag and put it in the input *@
+        <label>x</label><input type="text" name="x" /><br />
+        <label>y</label><input type="text" name="y" />
+        <input type="submit" value="add" formaction="/test/add" class="btn btn-danger"/>
+        <input type="submit" value="subtract" formaction="/test/subtract" class="btn btn-warning"/>
+    </form>
+</body>
+</html>

@@ -1,0 +1,25 @@
+﻿@model Department
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>ShowCourses</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+</head>
+<body>
+    <h1 class="alert alert-info">
+        Courses of Department @Model.DeptName
+    </h1>
+    <ul>
+        @foreach(var course in Model.Courses)
+        {
+            <li>@course.Name</li>
+        }
+    </ul>
+</body>
+</html>

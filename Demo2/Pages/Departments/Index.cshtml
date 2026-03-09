@@ -1,0 +1,28 @@
+﻿@page
+@model Demo2.Pages.Departments.IndexModel
+@{
+
+}
+
+<h1>Departments</h1>
+<a asp-page="Create" class="btn btn-primary">Create</a>
+<table class="table table-hover table-bordered">
+     <thead>
+        <tr>
+            <th>Id</th>     
+            <th>Name</th>
+            <th>Capacity</th>
+        </tr>
+     </thead>
+     <tbody>
+        @foreach (var dept in Model.Depts)
+        {
+            <tr>
+                <td>@dept.DeptId</td>
+                <td>@dept.DeptName</td>
+                <td>@dept.Capacity</td>
+                <td><a asp-page="Details" asp-route-id="@dept.DeptId" class="btn btn-warning">Details</a></td>
+            </tr>
+        }
+     </tbody>
+</table>

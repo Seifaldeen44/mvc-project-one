@@ -1,0 +1,14 @@
+﻿@page
+@model DisplayModel
+@{
+
+}
+
+
+    <h1>Hello To Razor Pages</h1>
+    <h1>@Model.Name @Model.Id</h1>
+    <form method="post">
+        <input asp-for="Id" />
+        <input type="submit" value="Add"/>
+    </form>
+

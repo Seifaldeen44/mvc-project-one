@@ -1,0 +1,13 @@
+﻿@page
+@model Demo2.Pages.Departments.CreateModel
+@{
+}
+<form method="post">
+    <label asp-for="Dept.DeptId"></label><input asp-for="Dept.DeptId" /> <span asp-validation-for="Dept.DeptId"></span> <br />
+    <label asp-for="Dept.DeptName"></label><input asp-for="Dept.DeptName" /><span asp-validation-for="Dept.DeptName"></span><br />
+    <label asp-for="Dept.Capacity"></label><input asp-for="Dept.Capacity" /><span asp-validation-for="Dept.Capacity"></span><br />
+    <input type="submit" value="Add" class="btn btn-primary" />
+</form>
+@section scripts{
+    <partial name="_ValidationScriptsPartial">
+}

@@ -1,0 +1,23 @@
+﻿@model Department
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Edit</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet"/>
+</head>
+<body>
+    <form method="post">
+        <input asp-for="DeptId" type="hidden" /> @*this is used because we want the DeptId to be returned back with the form*@@*use the dept id and type hidden or use in the controller department dept,int id*@
+        <input asp-for="DeptName" /><br />
+        <input asp-for="Capacity"/><br />
+        <input type="submit" value="Update" class="btn btn-success" />
+    </form>
+    </body>
+</html>
+ 

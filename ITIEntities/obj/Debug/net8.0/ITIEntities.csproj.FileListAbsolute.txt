@@ -1,0 +1,14 @@
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\bin\Debug\net8.0\ITIEntities.deps.json
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\bin\Debug\net8.0\ITIEntities.dll
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\bin\Debug\net8.0\ITIEntities.pdb
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.GeneratedMSBuildEditorConfig.editorconfig
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.AssemblyInfoInputs.cache
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.AssemblyInfo.cs
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.csproj.CoreCompileInputs.cache
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.dll
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\refint\ITIEntities.dll
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.pdb
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ref\ITIEntities.dll
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\bin\Debug\net8.0\ITIEntities.runtimeconfig.json
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.csproj.AssemblyReference.cache
+E:\ITI\C#\MVC_Projects\Day1\ITIEntities\obj\Debug\net8.0\ITIEntities.genruntimeconfig.cache

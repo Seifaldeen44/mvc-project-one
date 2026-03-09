@@ -1,0 +1,23 @@
+﻿@model RegisterVM
+@{
+    Layout = null;
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Register</title>
+</head>
+<body>
+    <h1>Register</h1>
+    <form method="post">
+        <div asp-validation-summary="ModelOnly"></div>
+       <label asp-for="Email"></label> <input asp-for="Email" /><span asp-validation-for="Email"></span><br />
+        <label asp-for="password"></label> <input asp-for="password" /><span asp-validation-for="password"></span><br />
+        <label asp-for="CPassword">Confirm Password</label> <input asp-for="CPassword" /><span asp-validation-for="CPassword"></span><br />
+        <input type="submit" value="Register"/>
+    </form>
+</body>
+</html>

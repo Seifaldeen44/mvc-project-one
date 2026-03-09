@@ -1,0 +1,52 @@
+﻿@model StudentVM
+@{
+    Layout = "_Layout2";
+    SelectList deptlist = new SelectList(ViewBag.depts,"DeptId","DeptName");
+}
+
+<!DOCTYPE html>
+
+<html>
+<head>
+    <meta name="viewport" content="width=device-width" />
+    <title>Create</title>
+    <link href="~/lib/bootstrap/dist/css/bootstrap.css" rel="stylesheet" />
+    <link rel="stylesheet" href="~/css/site.css" />@*this to match with what we did with the "site.css" .field-validation-error*@
+</head>
+<body>
+    @* <a asp-action="Index">Save</a> *@
+    <form method="post">
+        <label>StudentName</label><input asp-for="Name" />
+        <span asp-validation-for="Name"></span>
+        <br />
+        <label>StudentAge</label><input asp-for="Age" />
+        <span asp-validation-for="Age"></span>
+        <br />
+        <label>Email</label><input asp-for="Email" />
+        <span asp-validation-for="Email"></span>
+        <br />
+        <label>Password</label><input asp-for="Password" />
+        <span asp-validation-for="Password"></span>
+        <br />
+        <label>CPassword</label><input asp-for="CPassword" />
+        <span asp-validation-for="CPassword"></span>
+        <br />
+        <label asp-for="DeptNo">Department</label>
+        @* <label>DeptName</label><input asp-for="Department.DeptName" /><br /> *@
+        <select asp-for="DeptNo" asp-items="deptlist">
+            <option>Select Department</option>
+            @* @foreach(var item in ViewBag.depts) *@
+            @* { *@
+             @*     <option value="@item.DeptId">@item.DeptName</option> /////this or just make it under the layout *@
+            @* } *@
+        </select>
+        <span asp-validation-for="DeptNo"></span><br />
+        <input type="submit" value="Save" />
+    </form>
+    @section Scripts{
+    @* <script src="~/lib/jquery-validation/dist/jquery.validate.js"></script>@*all these jquery libraries is just to make sure of validation in the client side first before returning to the server side*@ 
+    @* <script src="~/lib/jquery-validation-unobtrusive/jquery.validate.unobtrusive.js"></script> //////replace these two line with one line*@
+        <partial name="_validationscriptspartial" />
+    }
+</body>
+</html>
