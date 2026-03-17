@@ -31,7 +31,7 @@ namespace ITIEntities.Data
         public DbSet<StudentCourse> StudentCourses { get; set; }
         protected override void OnConfiguring(DbContextOptionsBuilder optionsBuilder)
         {
-            optionsBuilder.UseSqlServer("Server = .;Initial Catalog=itialex46;Integrated Security=true;Encrypt=True;Trust Server Certificate=True");
+            optionsBuilder.UseSqlServer("Data Source=.\\SQLEXPRESS;Initial Catalog = DbMvcProjectDemo;Integrated Security=True;Encrypt = True;TrustServerCertificate=True");
             optionsBuilder.LogTo(Console.WriteLine,LogLevel.Information);
             base.OnConfiguring(optionsBuilder);
         }
