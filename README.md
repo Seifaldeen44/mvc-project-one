@@ -1,5 +1,5 @@
 <<<<<<< HEAD
-# MVC_Project (Demo1)
+# Student Management System  (Demo)
 
 Lightweight ASP.NET Core 8 application demonstrating:
 - ASP.NET Core MVC with Razor views
@@ -8,9 +8,9 @@ Lightweight ASP.NET Core 8 application demonstrating:
 - Generic repository (`EntityRepo<T>`) + Unit of Work (`UnitofWork`)
 
 ## Contents
-- `Demo1` — web project (startup in `Program.cs`)
-- `ITIEntities` — domain models, `ITIContext` (EF Core + Identity), repositories
-- `ITIEntities/Repo` — `EntityRepo<T>`, `UnitofWork`, repository implementations
+- `Demo1` â€” web project (startup in `Program.cs`)
+- `ITIEntities` â€” domain models, `ITIContext` (EF Core + Identity), repositories
+- `ITIEntities/Repo` â€” `EntityRepo<T>`, `UnitofWork`, repository implementations
 - Database models: `Student`, `Course`, `Department`, `StudentCourse`
 
 ## Prerequisites
@@ -69,7 +69,7 @@ Lightweight ASP.NET Core 8 application demonstrating:
 ## Troubleshooting
 - If EF tools not found: install with `dotnet tool install --global dotnet-ef` or use Visual Studio Package Manager Console.
 - SQL connectivity issues: confirm SQL instance name (e.g., `.\SQLEXPRESS`) and that the server allows TCP/Shared Memory.
-- Role seeding: roles are seeded in `OnModelCreating` — if missing, re-run migrations or create roles at runtime.
+- Role seeding: roles are seeded in `OnModelCreating` â€” if missing, re-run migrations or create roles at runtime.
 
 ## Contributing
 - Create feature branches, open PRs against `main`.
